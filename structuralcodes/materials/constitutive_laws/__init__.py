@@ -21,6 +21,7 @@ from ._parabolarectangle import ParabolaRectangle
 from ._parallel import Parallel
 from ._popovics import Popovics
 from ._sargin import Sargin
+from ._tcm import TensionChordModel
 from ._userdefined import UserDefined
 
 __all__ = [
@@ -43,6 +44,7 @@ __all__ = [
     'GeneralVecchioCollins',
     'calculate_principal_strains',
     'establish_strain_transformation_matrix',
+    'TensionChordModel',
 ]
 
 CONSTITUTIVE_LAWS: t.Dict[str, ConstitutiveLaw] = {
@@ -56,6 +58,7 @@ CONSTITUTIVE_LAWS: t.Dict[str, ConstitutiveLaw] = {
     'sargin': Sargin,
     'initialstrain': InitialStrain,
     'elasticfragiletension': ElasticFragileTension,
+    'tensionchordmodel': TensionChordModel,
 }
 
 
